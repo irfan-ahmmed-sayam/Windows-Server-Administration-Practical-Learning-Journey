@@ -8,7 +8,7 @@ The environment contains two separate LAN networks connected through VMware Logi
 
 ![Network Topology Lab Diagram](./Network%20Topology%20Lab%20Diagram.png)
 
-> **Important:** Upload the topology image to the root of this GitHub repository and keep its filename exactly as `Network Topology Lab Diagram.png` so that it displays correctly above.
+
 
 ## Lab Environment
 
@@ -54,7 +54,7 @@ The environment contains two separate LAN networks connected through VMware Logi
 
 ## YouTube Video
 
-**Video Link:** [Add your YouTube video link here](https://youtu.be/GFPautR-4Vw)
+**Video Link:** [Full SetUp Video](https://youtu.be/GFPautR-4Vw)
 
 ---
 
