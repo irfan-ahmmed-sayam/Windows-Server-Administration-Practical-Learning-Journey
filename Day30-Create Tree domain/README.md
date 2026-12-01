@@ -7,7 +7,7 @@ The lab includes an existing Root Domain (`abc.com`) and a newly created Tree Do
 
 ## Network Topology
 
-![Tree Domain Network Topology](Topology Infographic.png)
+[**Tree Domain Network Topology**](Topology Infographic.png)
 
 ## Lab Environment
 
