@@ -174,10 +174,10 @@ All configurations and demonstrations are performed in a virtual lab environment
 
 I share my technical learning journey, practical demonstrations, and project updates through my social platforms.
 
-🔗 LinkedIn: [https://www.linkedin.com/in/irfan-ahmmed-sayam]
-💻 GitHub: [https://github.com/irfan-ahmmed-sayam]
-📘 Facebook: [https://www.facebook.com/irfan.ahmmed.sayam]
-▶️ YouTube: [https://www.youtube.com/@themeaningofn]
+- 🔗 **LinkedIn:** [Irfan Ahmmed Sayam](https://www.linkedin.com/in/irfan-ahmmed-sayam)
+- 💻 **GitHub:** [irfan-ahmmed-sayam](https://github.com/irfan-ahmmed-sayam)
+- 📘 **Facebook:** [Irfan Ahmmed Sayam](https://www.facebook.com/irfan.ahmmed.sayam)
+- ▶️ **YouTube:** [The Meaning of N](https://www.youtube.com/@themeaningofn)
 
 Thank you for visiting my repository!
 
