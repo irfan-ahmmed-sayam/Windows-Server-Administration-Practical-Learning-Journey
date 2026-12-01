@@ -174,7 +174,10 @@ All configurations and demonstrations are performed in a virtual lab environment
 
 I share my technical learning journey, practical demonstrations, and project updates through my social platforms.
 
-
+🔗 LinkedIn: [https://www.linkedin.com/in/irfan-ahmmed-sayam]
+💻 GitHub: [https://github.com/irfan-ahmmed-sayam]
+📘 Facebook: [https://www.facebook.com/irfan.ahmmed.sayam]
+▶️ YouTube: [https://www.youtube.com/@themeaningofn]
 
 Thank you for visiting my repository!
 
